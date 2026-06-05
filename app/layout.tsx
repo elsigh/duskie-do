@@ -20,8 +20,8 @@ const mono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "duskie-do",
-  description: "A Next.js starter for Ash agents with AI Elements.",
+  title: "Duskie-Do Portrait Parlor",
+  description: "An Ash dog-agent selling NFT-ready portrait pics over x402.",
 };
 
 export default function RootLayout({ children }: { readonly children: ReactNode }) {

@@ -1,0 +1,22 @@
+<svg width="192" height="192" viewBox="0 0 192 192" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Duskie-Do</title>
+  <desc id="desc">A cute long-haired chihuahua mascot icon.</desc>
+  <rect width="192" height="192" rx="42" fill="#FFF8EA"/>
+  <path d="M45 76C37 62 35 43 44 29C61 34 73 47 78 64L45 76Z" fill="#3B2A1F"/>
+  <path d="M147 76C155 62 157 43 148 29C131 34 119 47 114 64L147 76Z" fill="#3B2A1F"/>
+  <path d="M41 72C25 95 25 135 54 154C77 170 116 170 139 154C168 135 167 95 151 72C139 55 120 46 96 46C72 46 53 55 41 72Z" fill="#6B442E"/>
+  <path d="M50 73C37 94 39 127 62 143C80 155 112 155 130 143C153 127 155 94 142 73C131 58 115 51 96 51C77 51 61 58 50 73Z" fill="#8B5B3D"/>
+  <path d="M64 83C52 104 50 131 65 151C45 143 33 123 35 101C37 86 47 77 64 83Z" fill="#4D3326"/>
+  <path d="M128 83C140 104 142 131 127 151C147 143 159 123 157 101C155 86 145 77 128 83Z" fill="#4D3326"/>
+  <path d="M64 91C71 80 82 75 96 75C110 75 121 80 128 91C124 119 113 137 96 137C79 137 68 119 64 91Z" fill="#F2C58C"/>
+  <path d="M79 104C79 109 76 112 72 112C68 112 65 109 65 104C65 99 68 96 72 96C76 96 79 99 79 104Z" fill="#201915"/>
+  <path d="M127 104C127 109 124 112 120 112C116 112 113 109 113 104C113 99 116 96 120 96C124 96 127 99 127 104Z" fill="#201915"/>
+  <path d="M100 116C100 120 98 122 96 122C94 122 92 120 92 116C92 113 94 111 96 111C98 111 100 113 100 116Z" fill="#201915"/>
+  <path d="M84 126C89 132 103 132 108 126" stroke="#201915" stroke-width="5" stroke-linecap="round"/>
+  <path d="M72 62C82 56 110 56 120 62" stroke="#DCA864" stroke-width="8" stroke-linecap="round"/>
+  <path d="M52 141C53 158 65 169 81 173" stroke="#3B2A1F" stroke-width="8" stroke-linecap="round"/>
+  <path d="M140 141C139 158 127 169 111 173" stroke="#3B2A1F" stroke-width="8" stroke-linecap="round"/>
+  <path d="M59 153C71 166 121 166 133 153" stroke="#F1B866" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="76" cy="101" r="3" fill="#FFFFFF"/>
+  <circle cx="124" cy="101" r="3" fill="#FFFFFF"/>
+</svg>
