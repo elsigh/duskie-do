@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "experimentalServices": {
+    "web": {
+      "entrypoint": ".",
+      "framework": "nextjs",
+      "routePrefix": "/"
+    },
+    "ash": {
+      "buildCommand": "ash build",
+      "entrypoint": ".",
+      "framework": "ash",
+      "routePrefix": "/_ash_internal/ash"
+    }
+  }
+}
